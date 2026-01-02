@@ -2,6 +2,27 @@
 
 A modern job landing page built with [Next.js](https://nextjs.org) to showcase job opportunities and attract potential candidates.
 
+## 🚀 Live Demo
+
+[View Live Site](https://aau-job-landing-page.vercel.app)
+
+## 📋 About This Project
+
+This job landing page is designed to help companies attract top talent by showcasing:
+
+- **Job Opportunities**: Display available positions with detailed descriptions
+- **Company Culture**: Highlight your company's values and work environment
+- **Benefits & Perks**: Showcase what makes your company a great place to work
+- **Application Process**: Streamlined application flow for candidates
+- **Responsive Design**: Optimized for all devices and screen sizes
+
+### Features
+- Modern, clean design
+- Fast loading with Next.js optimization
+- Mobile-responsive layout
+- SEO-friendly structure
+- Easy to customize and maintain
+
 ## Getting Started
 
 First, run the development server:
